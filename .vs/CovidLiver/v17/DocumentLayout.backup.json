@@ -3,36 +3,78 @@
   "WorkspaceRootPath": "C:\\Users\\tania\\source\\repos\\CovidLiver\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{D3FC4125-F8EC-40FE-B057-23B209F2CE12}|CovidLiver\\CovidLiver.csproj|c:\\users\\tania\\source\\repos\\covidliver\\covidliver\\predictor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D3FC4125-F8EC-40FE-B057-23B209F2CE12}|CovidLiver\\CovidLiver.csproj|solutionrelative:covidliver\\predictor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{D3FC4125-F8EC-40FE-B057-23B209F2CE12}|CovidLiver\\CovidLiver.csproj|c:\\users\\tania\\source\\repos\\covidliver\\covidliver\\trainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D3FC4125-F8EC-40FE-B057-23B209F2CE12}|CovidLiver\\CovidLiver.csproj|solutionrelative:covidliver\\trainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D3FC4125-F8EC-40FE-B057-23B209F2CE12}|CovidLiver\\CovidLiver.csproj|c:\\users\\tania\\source\\repos\\covidliver\\covidliver\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D3FC4125-F8EC-40FE-B057-23B209F2CE12}|CovidLiver\\CovidLiver.csproj|solutionrelative:covidliver\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D3FC4125-F8EC-40FE-B057-23B209F2CE12}|CovidLiver\\CovidLiver.csproj|c:\\users\\tania\\source\\repos\\covidliver\\covidliver\\labelmappingfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D3FC4125-F8EC-40FE-B057-23B209F2CE12}|CovidLiver\\CovidLiver.csproj|solutionrelative:covidliver\\labelmappingfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D3FC4125-F8EC-40FE-B057-23B209F2CE12}|CovidLiver\\CovidLiver.csproj|c:\\users\\tania\\source\\repos\\covidliver\\covidliver\\modelinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D3FC4125-F8EC-40FE-B057-23B209F2CE12}|CovidLiver\\CovidLiver.csproj|solutionrelative:covidliver\\modelinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D3FC4125-F8EC-40FE-B057-23B209F2CE12}|CovidLiver\\CovidLiver.csproj|c:\\users\\tania\\source\\repos\\covidliver\\covidliver\\modeloutput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D3FC4125-F8EC-40FE-B057-23B209F2CE12}|CovidLiver\\CovidLiver.csproj|solutionrelative:covidliver\\modeloutput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{D3FC4125-F8EC-40FE-B057-23B209F2CE12}|CovidLiver\\CovidLiver.csproj|c:\\users\\tania\\source\\repos\\covidliver\\covidliver\\covidliver.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{D3FC4125-F8EC-40FE-B057-23B209F2CE12}|CovidLiver\\CovidLiver.csproj|solutionrelative:covidliver\\covidliver.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{D3FC4125-F8EC-40FE-B057-23B209F2CE12}|CovidLiver\\CovidLiver.csproj|c:\\users\\tania\\source\\repos\\covidliver\\covidliver\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3FC4125-F8EC-40FE-B057-23B209F2CE12}|CovidLiver\\CovidLiver.csproj|solutionrelative:covidliver\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3FC4125-F8EC-40FE-B057-23B209F2CE12}|CovidLiver\\CovidLiver.csproj|c:\\users\\tania\\source\\repos\\covidliver\\covidliver\\predictor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3FC4125-F8EC-40FE-B057-23B209F2CE12}|CovidLiver\\CovidLiver.csproj|solutionrelative:covidliver\\predictor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3FC4125-F8EC-40FE-B057-23B209F2CE12}|CovidLiver\\CovidLiver.csproj|c:\\users\\tania\\source\\repos\\covidliver\\covidliver\\onnxexporter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3FC4125-F8EC-40FE-B057-23B209F2CE12}|CovidLiver\\CovidLiver.csproj|solutionrelative:covidliver\\onnxexporter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3FC4125-F8EC-40FE-B057-23B209F2CE12}|CovidLiver\\CovidLiver.csproj|c:\\users\\tania\\source\\repos\\covidliver\\covidliver\\modeloutput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3FC4125-F8EC-40FE-B057-23B209F2CE12}|CovidLiver\\CovidLiver.csproj|solutionrelative:covidliver\\modeloutput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3FC4125-F8EC-40FE-B057-23B209F2CE12}|CovidLiver\\CovidLiver.csproj|c:\\users\\tania\\source\\repos\\covidliver\\covidliver\\modelinputtrain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3FC4125-F8EC-40FE-B057-23B209F2CE12}|CovidLiver\\CovidLiver.csproj|solutionrelative:covidliver\\modelinputtrain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3FC4125-F8EC-40FE-B057-23B209F2CE12}|CovidLiver\\CovidLiver.csproj|c:\\users\\tania\\source\\repos\\covidliver\\covidliver\\modelinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3FC4125-F8EC-40FE-B057-23B209F2CE12}|CovidLiver\\CovidLiver.csproj|solutionrelative:covidliver\\modelinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33EF8609-2789-43F8-AFC4-E121E3738AB2}|CovidLiver.Web1\\CovidLiver.Web1.csproj|c:\\users\\tania\\source\\repos\\covidliver\\covidliver.web1\\services\\onnxpredictionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33EF8609-2789-43F8-AFC4-E121E3738AB2}|CovidLiver.Web1\\CovidLiver.Web1.csproj|solutionrelative:covidliver.web1\\services\\onnxpredictionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33EF8609-2789-43F8-AFC4-E121E3738AB2}|CovidLiver.Web1\\CovidLiver.Web1.csproj|c:\\users\\tania\\source\\repos\\covidliver\\covidliver.web1\\dto\\liverresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33EF8609-2789-43F8-AFC4-E121E3738AB2}|CovidLiver.Web1\\CovidLiver.Web1.csproj|solutionrelative:covidliver.web1\\dto\\liverresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33EF8609-2789-43F8-AFC4-E121E3738AB2}|CovidLiver.Web1\\CovidLiver.Web1.csproj|c:\\users\\tania\\source\\repos\\covidliver\\covidliver.web1\\dto\\liverrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33EF8609-2789-43F8-AFC4-E121E3738AB2}|CovidLiver.Web1\\CovidLiver.Web1.csproj|solutionrelative:covidliver.web1\\dto\\liverrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33EF8609-2789-43F8-AFC4-E121E3738AB2}|CovidLiver.Web1\\CovidLiver.Web1.csproj|c:\\users\\tania\\source\\repos\\covidliver\\covidliver.web1\\controllers\\predictcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33EF8609-2789-43F8-AFC4-E121E3738AB2}|CovidLiver.Web1\\CovidLiver.Web1.csproj|solutionrelative:covidliver.web1\\controllers\\predictcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33EF8609-2789-43F8-AFC4-E121E3738AB2}|CovidLiver.Web1\\CovidLiver.Web.csproj|c:\\users\\tania\\source\\repos\\covidliver\\covidliver.web1\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{33EF8609-2789-43F8-AFC4-E121E3738AB2}|CovidLiver.Web1\\CovidLiver.Web.csproj|solutionrelative:covidliver.web1\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33EF8609-2789-43F8-AFC4-E121E3738AB2}|CovidLiver.Web1\\CovidLiver.Web.csproj|c:\\users\\tania\\source\\repos\\covidliver\\covidliver.web1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33EF8609-2789-43F8-AFC4-E121E3738AB2}|CovidLiver.Web1\\CovidLiver.Web.csproj|solutionrelative:covidliver.web1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33EF8609-2789-43F8-AFC4-E121E3738AB2}|CovidLiver.Web1\\CovidLiver.Web.csproj|c:\\users\\tania\\source\\repos\\covidliver\\covidliver.web1\\covidliver.web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{33EF8609-2789-43F8-AFC4-E121E3738AB2}|CovidLiver.Web1\\CovidLiver.Web.csproj|solutionrelative:covidliver.web1\\covidliver.web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3FC4125-F8EC-40FE-B057-23B209F2CE12}|CovidLiver\\CovidLiver.csproj|c:\\users\\tania\\source\\repos\\covidliver\\covidliver\\data\\liver_ml_ready_500.csv||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{D3FC4125-F8EC-40FE-B057-23B209F2CE12}|CovidLiver\\CovidLiver.csproj|solutionrelative:covidliver\\data\\liver_ml_ready_500.csv||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{D3FC4125-F8EC-40FE-B057-23B209F2CE12}|CovidLiver\\CovidLiver.csproj|c:\\users\\tania\\source\\repos\\covidliver\\covidliver\\data\\covid-liver.csv||{8B382828-6202-11D1-8870-0000F87579D2}",
       "RelativeMoniker": "D:0:0:{D3FC4125-F8EC-40FE-B057-23B209F2CE12}|CovidLiver\\CovidLiver.csproj|solutionrelative:covidliver\\data\\covid-liver.csv||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\dotnet\\sdk\\10.0.100\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.EolTargetFrameworks.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     }
   ],
   "DocumentGroupContainers": [
@@ -42,17 +84,17 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
               "Title": "Predictor.cs",
               "DocumentMoniker": "C:\\Users\\tania\\source\\repos\\CovidLiver\\CovidLiver\\Predictor.cs",
               "RelativeDocumentMoniker": "CovidLiver\\Predictor.cs",
-              "ToolTip": "C:\\Users\\tania\\source\\repos\\CovidLiver\\CovidLiver\\Predictor.cs*",
-              "RelativeToolTip": "CovidLiver\\Predictor.cs*",
-              "ViewState": "AgIAAAoAAAAAAAAAAAAcwBcAAAAJAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\tania\\source\\repos\\CovidLiver\\CovidLiver\\Predictor.cs",
+              "RelativeToolTip": "CovidLiver\\Predictor.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAAAB0AAAA0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-11T20:22:37.356Z",
               "EditorCaption": ""
@@ -65,48 +107,48 @@
               "RelativeDocumentMoniker": "CovidLiver\\Program.cs",
               "ToolTip": "C:\\Users\\tania\\source\\repos\\CovidLiver\\CovidLiver\\Program.cs",
               "RelativeToolTip": "CovidLiver\\Program.cs",
-              "ViewState": "AgIAAAIAAAAAAAAAAAA2wBIAAAAXAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-11T20:17:20.166Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "Trainer.cs",
               "DocumentMoniker": "C:\\Users\\tania\\source\\repos\\CovidLiver\\CovidLiver\\Trainer.cs",
               "RelativeDocumentMoniker": "CovidLiver\\Trainer.cs",
-              "ToolTip": "C:\\Users\\tania\\source\\repos\\CovidLiver\\CovidLiver\\Trainer.cs",
-              "RelativeToolTip": "CovidLiver\\Trainer.cs",
-              "ViewState": "AgIAAIAAAAAAAAAAAAAgwJAAAAAKAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\tania\\source\\repos\\CovidLiver\\CovidLiver\\Trainer.cs*",
+              "RelativeToolTip": "CovidLiver\\Trainer.cs*",
+              "ViewState": "AgIAADEAAAAAAAAAAAAQwDwAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-11T20:21:07.059Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "LabelMappingFactory.cs",
-              "DocumentMoniker": "C:\\Users\\tania\\source\\repos\\CovidLiver\\CovidLiver\\LabelMappingFactory.cs",
-              "RelativeDocumentMoniker": "CovidLiver\\LabelMappingFactory.cs",
-              "ToolTip": "C:\\Users\\tania\\source\\repos\\CovidLiver\\CovidLiver\\LabelMappingFactory.cs",
-              "RelativeToolTip": "CovidLiver\\LabelMappingFactory.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-11T21:12:35.935Z",
+              "DocumentIndex": 1,
+              "Title": "CovidLiver.csproj",
+              "DocumentMoniker": "C:\\Users\\tania\\source\\repos\\CovidLiver\\CovidLiver\\CovidLiver.csproj",
+              "RelativeDocumentMoniker": "CovidLiver\\CovidLiver.csproj",
+              "ToolTip": "C:\\Users\\tania\\source\\repos\\CovidLiver\\CovidLiver\\CovidLiver.csproj",
+              "RelativeToolTip": "CovidLiver\\CovidLiver.csproj",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAowCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-11T20:19:34.859Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "ModelInput.cs",
-              "DocumentMoniker": "C:\\Users\\tania\\source\\repos\\CovidLiver\\CovidLiver\\ModelInput.cs",
-              "RelativeDocumentMoniker": "CovidLiver\\ModelInput.cs",
-              "ToolTip": "C:\\Users\\tania\\source\\repos\\CovidLiver\\CovidLiver\\ModelInput.cs",
-              "RelativeToolTip": "CovidLiver\\ModelInput.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAA2wBMAAAAVAAAAAAAAAA==",
+              "Title": "OnnxExporter.cs",
+              "DocumentMoniker": "C:\\Users\\tania\\source\\repos\\CovidLiver\\CovidLiver\\OnnxExporter.cs",
+              "RelativeDocumentMoniker": "CovidLiver\\OnnxExporter.cs",
+              "ToolTip": "C:\\Users\\tania\\source\\repos\\CovidLiver\\CovidLiver\\OnnxExporter.cs",
+              "RelativeToolTip": "CovidLiver\\OnnxExporter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAADAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-11T20:20:36.575Z",
+              "WhenOpened": "2025-12-12T17:18:25.428Z",
               "EditorCaption": ""
             },
             {
@@ -125,27 +167,170 @@
             {
               "$type": "Document",
               "DocumentIndex": 6,
-              "Title": "CovidLiver",
-              "DocumentMoniker": "C:\\Users\\tania\\source\\repos\\CovidLiver\\CovidLiver\\CovidLiver.csproj",
-              "RelativeDocumentMoniker": "CovidLiver\\CovidLiver.csproj",
-              "ToolTip": "C:\\Users\\tania\\source\\repos\\CovidLiver\\CovidLiver\\CovidLiver.csproj",
-              "RelativeToolTip": "CovidLiver\\CovidLiver.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-12-11T20:19:34.859Z",
+              "Title": "ModelInputTrain.cs",
+              "DocumentMoniker": "C:\\Users\\tania\\source\\repos\\CovidLiver\\CovidLiver\\ModelInputTrain.cs",
+              "RelativeDocumentMoniker": "CovidLiver\\ModelInputTrain.cs",
+              "ToolTip": "C:\\Users\\tania\\source\\repos\\CovidLiver\\CovidLiver\\ModelInputTrain.cs",
+              "RelativeToolTip": "CovidLiver\\ModelInputTrain.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T18:09:23.692Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 7,
+              "Title": "ModelInput.cs",
+              "DocumentMoniker": "C:\\Users\\tania\\source\\repos\\CovidLiver\\CovidLiver\\ModelInput.cs",
+              "RelativeDocumentMoniker": "CovidLiver\\ModelInput.cs",
+              "ToolTip": "C:\\Users\\tania\\source\\repos\\CovidLiver\\CovidLiver\\ModelInput.cs",
+              "RelativeToolTip": "CovidLiver\\ModelInput.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAA2wAwAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T20:20:36.575Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "OnnxPredictionService.cs",
+              "DocumentMoniker": "C:\\Users\\tania\\source\\repos\\CovidLiver\\CovidLiver.Web1\\Services\\OnnxPredictionService.cs",
+              "RelativeDocumentMoniker": "CovidLiver.Web1\\Services\\OnnxPredictionService.cs",
+              "ToolTip": "C:\\Users\\tania\\source\\repos\\CovidLiver\\CovidLiver.Web1\\Services\\OnnxPredictionService.cs",
+              "RelativeToolTip": "CovidLiver.Web1\\Services\\OnnxPredictionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T17:47:33.674Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LiverResponse.cs",
+              "DocumentMoniker": "C:\\Users\\tania\\source\\repos\\CovidLiver\\CovidLiver.Web1\\Dto\\LiverResponse.cs",
+              "RelativeDocumentMoniker": "CovidLiver.Web1\\Dto\\LiverResponse.cs",
+              "ToolTip": "C:\\Users\\tania\\source\\repos\\CovidLiver\\CovidLiver.Web1\\Dto\\LiverResponse.cs",
+              "RelativeToolTip": "CovidLiver.Web1\\Dto\\LiverResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T17:46:00.548Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LiverRequest.cs",
+              "DocumentMoniker": "C:\\Users\\tania\\source\\repos\\CovidLiver\\CovidLiver.Web1\\Dto\\LiverRequest.cs",
+              "RelativeDocumentMoniker": "CovidLiver.Web1\\Dto\\LiverRequest.cs",
+              "ToolTip": "C:\\Users\\tania\\source\\repos\\CovidLiver\\CovidLiver.Web1\\Dto\\LiverRequest.cs",
+              "RelativeToolTip": "CovidLiver.Web1\\Dto\\LiverRequest.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAA5wBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T17:45:48.451Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PredictController.cs",
+              "DocumentMoniker": "C:\\Users\\tania\\source\\repos\\CovidLiver\\CovidLiver.Web1\\Controllers\\PredictController.cs",
+              "RelativeDocumentMoniker": "CovidLiver.Web1\\Controllers\\PredictController.cs",
+              "ToolTip": "C:\\Users\\tania\\source\\repos\\CovidLiver\\CovidLiver.Web1\\Controllers\\PredictController.cs",
+              "RelativeToolTip": "CovidLiver.Web1\\Controllers\\PredictController.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAuwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T17:45:17.127Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "index.html",
+              "DocumentMoniker": "C:\\Users\\tania\\source\\repos\\CovidLiver\\CovidLiver.Web1\\wwwroot\\index.html",
+              "RelativeDocumentMoniker": "CovidLiver.Web1\\wwwroot\\index.html",
+              "ToolTip": "C:\\Users\\tania\\source\\repos\\CovidLiver\\CovidLiver.Web1\\wwwroot\\index.html",
+              "RelativeToolTip": "CovidLiver.Web1\\wwwroot\\index.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAM4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-12-12T17:59:17.761Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\tania\\source\\repos\\CovidLiver\\CovidLiver.Web1\\Program.cs",
+              "RelativeDocumentMoniker": "CovidLiver.Web1\\Program.cs",
+              "ToolTip": "C:\\Users\\tania\\source\\repos\\CovidLiver\\CovidLiver.Web1\\Program.cs",
+              "RelativeToolTip": "CovidLiver.Web1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T17:48:58.192Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CovidLiver.Web.csproj",
+              "DocumentMoniker": "C:\\Users\\tania\\source\\repos\\CovidLiver\\CovidLiver.Web1\\CovidLiver.Web.csproj",
+              "RelativeDocumentMoniker": "CovidLiver.Web1\\CovidLiver.Web.csproj",
+              "ToolTip": "C:\\Users\\tania\\source\\repos\\CovidLiver\\CovidLiver.Web1\\CovidLiver.Web.csproj",
+              "RelativeToolTip": "CovidLiver.Web1\\CovidLiver.Web.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-12T17:40:47.366Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "liver_ml_ready_500.csv",
+              "DocumentMoniker": "C:\\Users\\tania\\source\\repos\\CovidLiver\\CovidLiver\\Data\\liver_ml_ready_500.csv",
+              "RelativeDocumentMoniker": "CovidLiver\\Data\\liver_ml_ready_500.csv",
+              "ToolTip": "C:\\Users\\tania\\source\\repos\\CovidLiver\\CovidLiver\\Data\\liver_ml_ready_500.csv",
+              "RelativeToolTip": "CovidLiver\\Data\\liver_ml_ready_500.csv",
+              "ViewState": "AgIAAN4BAAAAAAAAAABBwPABAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002120|",
+              "WhenOpened": "2025-12-12T17:16:01.805Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
               "Title": "covid-liver.csv",
               "DocumentMoniker": "C:\\Users\\tania\\source\\repos\\CovidLiver\\CovidLiver\\Data\\covid-liver.csv",
               "RelativeDocumentMoniker": "CovidLiver\\Data\\covid-liver.csv",
               "ToolTip": "C:\\Users\\tania\\source\\repos\\CovidLiver\\CovidLiver\\Data\\covid-liver.csv",
               "RelativeToolTip": "CovidLiver\\Data\\covid-liver.csv",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALoBAABMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002120|",
               "WhenOpened": "2025-12-11T20:19:23.349Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Microsoft.Common.CurrentVersion.targets",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ViewState": "AgIAAFEHAAAAAAAAAAAYwGAHAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-12-12T16:54:55.046Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Microsoft.NET.EolTargetFrameworks.targets",
+              "DocumentMoniker": "C:\\Program Files\\dotnet\\sdk\\10.0.100\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.EolTargetFrameworks.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Program Files\\dotnet\\sdk\\10.0.100\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.EolTargetFrameworks.targets",
+              "ToolTip": "C:\\Program Files\\dotnet\\sdk\\10.0.100\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.EolTargetFrameworks.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Program Files\\dotnet\\sdk\\10.0.100\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.EolTargetFrameworks.targets",
+              "ViewState": "AgIAABAAAAAAAAAAAAAYwB8AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-12-12T16:51:49.564Z",
               "EditorCaption": ""
             }
           ]

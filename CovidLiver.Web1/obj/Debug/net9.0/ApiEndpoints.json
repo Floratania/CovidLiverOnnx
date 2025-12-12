@@ -1,0 +1,18 @@
+[
+  {
+    "ContainingType": "CovidLiver.Web.Controllers.PredictController",
+    "Method": "Predict",
+    "RelativePath": "api/predict",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "CovidLiver.Web.Dto.LiverRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

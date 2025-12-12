@@ -51,9 +51,21 @@
         "net9.0": {
           "targetAlias": "net9.0",
           "dependencies": {
+            "Microsoft.Extensions.ML": {
+              "target": "Package",
+              "version": "[5.0.0, )"
+            },
             "Microsoft.ML": {
               "target": "Package",
               "version": "[5.0.0, )"
+            },
+            "Microsoft.ML.OnnxConverter": {
+              "target": "Package",
+              "version": "[0.23.0, )"
+            },
+            "Microsoft.ML.OnnxRuntime": {
+              "target": "Package",
+              "version": "[1.17.1, )"
             }
           },
           "imports": [
